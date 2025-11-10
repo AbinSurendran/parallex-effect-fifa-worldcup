@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIFA World Cup 2026 | Official Parallax Experience</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/wcTrophy.jpg" />
+  </head>
+
+  <body class="bg-black text-white font-[Poppins] overflow-x-hidden">
+    <!-- 🌍 HERO SECTION -->
+    <section
+      class="relative h-screen flex flex-col justify-center items-center text-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-cover bg-center parallax"
+        style="background-image: url('assets/wcStadium.jpg')"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/60 to-black"
+      ></div>
+      <div class="relative z-10 space-y-6 fade-in">
+        <h1
+          class="text-6xl md:text-8xl font-extrabold gradient-text animate-pulse"
+        >
+          FIFA WORLD CUP 2026
+        </h1>
+        <p class="text-xl md:text-2xl max-w-2xl mx-auto text-gray-300">
+          Three Nations. One Dream. The Greatest Game on Earth.
+        </p>
+        <div class="flex justify-center gap-4 mt-6">
+          <a href="#about" class="btn-primary">Explore</a>
+          <a href="#tickets" class="btn-secondary">Get Tickets</a>
+        </div>
+      </div>
+
+      <div
+        class="absolute bottom-10 flex flex-col items-center animate-bounce text-gray-300"
+      >
+        <span>Scroll</span>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          class="w-6 h-6"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M19 9l-7 7-7-7"
+          />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ⚽ ABOUT SECTION -->
+    <section id="about" class="relative py-24 text-center overflow-hidden">
+      <div
+        class="absolute inset-0 bg-fixed bg-cover opacity-20 parallax"
+        style="background-image: url('assets/wcPitch.jpg')"
+      ></div>
+      <div class="relative z-10 max-w-5xl mx-auto fade-in">
+        <h2 class="section-title">A Tournament Like No Other</h2>
+        <p class="text-lg text-gray-300 leading-relaxed mt-4">
+          The 2026 FIFA World Cup marks a historic first — hosted jointly by the
+          USA, Canada, and Mexico. With 48 nations and over 100 matches, this
+          event redefines football’s global spirit.
+        </p>
+        <div class="grid md:grid-cols-3 gap-8 mt-12 text-left">
+          <div class="card">
+            <h3 class="text-3xl font-bold text-wc-red">48 Teams</h3>
+            <p>
+              More nations, more dreams, more stories to be written on
+              football’s biggest stage.
+            </p>
+          </div>
+          <div class="card">
+            <h3 class="text-3xl font-bold text-wc-gold">16 Cities</h3>
+            <p>
+              Experience football fever from Toronto to Mexico City — a truly
+              continental celebration.
+            </p>
+          </div>
+          <div class="card">
+            <h3 class="text-3xl font-bold text-wc-blue">3 Nations</h3>
+            <p>
+              USA, Canada, and Mexico unite in passion, pride, and purpose to
+              host the world’s finest.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🏆 TROPHY SECTION -->
+    <section id="trophy" class="relative py-24 overflow-hidden">
+      <div
+        class="absolute inset-0 bg-cover bg-center opacity-30 parallax"
+        style="background-image: url('assets/wcTrophy.jpg')"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-black/80 to-transparent"
+      ></div>
+      <div class="relative z-10 max-w-6xl mx-auto px-6 text-center fade-in">
+        <h2 class="section-title">The Trophy Awaits</h2>
+        <p class="max-w-3xl mx-auto text-gray-300 mt-6">
+          Every four years, nations unite in pursuit of football’s most iconic
+          prize. The World Cup trophy — 6.1 kilograms of pure glory — symbolizes
+          excellence and eternal pride.
+        </p>
+        <div class="flex justify-center mt-10">
+          <img
+            src="assets/wcTrophy.jpg"
+            class="w-64 h-64 rounded-full shadow-2xl glow-gold border-4 border-yellow-500"
+            alt="World Cup Trophy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 🌟 HIGHLIGHTS -->
+    <section
+      class="relative py-24 bg-gradient-to-b from-black via-gray-900 to-black"
+    >
+      <div
+        class="absolute inset-0 bg-cover bg-center parallax"
+        style="background-image: url('assets/wcParticles.jpg')"
+      ></div>
+
+      <div class="max-w-6xl mx-auto px-6 text-center fade-in">
+        <h2 class="section-title">Highlights & Stats</h2>
+        <div class="grid md:grid-cols-4 gap-8 mt-12">
+          <div class="highlight-card">
+            <h3 class="text-5xl font-bold text-wc-red">104</h3>
+            <p class="uppercase text-gray-400">Matches</p>
+          </div>
+          <div class="highlight-card">
+            <h3 class="text-5xl font-bold text-wc-blue">48</h3>
+            <p class="uppercase text-gray-400">Teams</p>
+          </div>
+          <div class="highlight-card">
+            <h3 class="text-5xl font-bold text-wc-gold">16</h3>
+            <p class="uppercase text-gray-400">Venues</p>
+          </div>
+          <div class="highlight-card">
+            <h3 class="text-5xl font-bold text-wc-red">3</h3>
+            <p class="uppercase text-gray-400">Nations</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 🎟️ TICKETS -->
+    <section id="tickets" class="relative py-24 text-center bg-black">
+      <h2 class="section-title">Be Part of History</h2>
+      <p class="text-gray-300 mt-4 max-w-2xl mx-auto">
+        Secure your place at the biggest sporting event on Earth.
+      </p>
+      <div class="mt-8 flex justify-center gap-6 fade-in">
+        <a href="#" class="btn-primary glow-red">Buy Tickets</a>
+        <a href="#" class="btn-secondary glow-blue">Explore Venues</a>
+      </div>
+    </section>
+
+    <!-- ⚡ FOOTER -->
+    <footer
+      class="bg-black border-t border-gray-800 py-8 text-center text-gray-400 text-sm"
+    >
+      © 2026 FIFA World Cup Experience | Designed by You ⚽ | Made with ❤️ +
+      Tailwind
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
